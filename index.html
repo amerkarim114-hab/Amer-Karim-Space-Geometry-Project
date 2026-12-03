@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="notebook">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Amer Karim Space Geometry Project | مشروع الهندسة الفراغية - عامر كريم</title>
+<meta name="description" content="مشروع تطبيقي لشيتات الفراغية: نقط ومتجهات ومستقيم ومستوى مربوطين بحالة درون واحدة. Amer Karim">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">∑</span><div><b>Amer Karim</b><small>مشروع الهندسة الفراغية: درون وسطح مائل | ثانوية عامة 2027</small></div></div>
+  <div class="themes" role="group" aria-label="التصميم"><button data-set="blueprint">Blueprint</button><button data-set="notebook">Notebook</button><button data-set="aurora">Aurora</button></div>
+</header>
+<div class="links" id="links"></div>
+<main style="max-width:1150px;margin:0 auto;padding:18px">
+<h1>مشروع الهندسة الفراغية: درون وسطح مائل</h1>
+<div class="story"><b>الحالة العملية:</b> A وB وC ثلاث نقط على سطح مائل، وP طائرة درون، وD اتجاه مسار الهبوط، وQ نقطة تانية في الفراغ. كل نوع سؤال في شيتات الفراغية (متجهات، ضرب قياسي واتجاهي، مستقيم، مستوى، بعد، زاوية، حجم) بيتحسب على نفس النقط.</div>
+<div class="panel form"><label>A <input id="A" dir="ltr" value="0, 0, 0"></label><label>B <input id="B" dir="ltr" value="4, 0, 1"></label><label>C <input id="C" dir="ltr" value="0, 3, 1"></label><label>P <input id="P" dir="ltr" value="1, 1, 6"></label><label>Q <input id="Q" dir="ltr" value="2, 2, 2"></label><label>اتجاه D <input id="D" dir="ltr" value="1, 1, -2"></label></div>
+<div id="presets" class="presets"></div>
+<canvas id="cv" width="900" height="420"></canvas>
+<div class="qgrid" id="cards"></div>
+<div class="story" id="link-note"></div>
+</main>
+<footer>© Amer Karim 2026 · مشروع تطبيقي من شيتات الرياضة · بدون حلول منقولة وبدون نظريات</footer>
+<script src="mathcore.js"></script>
+<script src="common.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
